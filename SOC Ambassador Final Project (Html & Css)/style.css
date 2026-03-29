@@ -1,0 +1,394 @@
+    
+    /*====Universal Selector=====*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("/Asset/images/background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+        /*========HomePage=========*/
+
+.nav-bar{
+    display:flex;
+    justify-content: space-between;
+    padding: 14px 24px;         /*====top/bottom, left/right====*/
+    background: #f5f0f0;
+}
+
+.main-logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    font-family: 'Syne', sans-serif;
+    letter-spacing: -0.5px;
+}
+
+span{
+    color: red;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 1.5rem;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+.hero{
+    padding: 80px 24px;
+    text-align: center;
+    align-content: center;
+}
+
+.main-title{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.hero h1{
+    font-size: 3rem;
+    letter-spacing: -2px;
+}
+
+.hero h1 span{
+    color: red;
+}
+
+.hero p {
+    font-size: 1rem;
+    color:gray;
+    margin-bottom: 32px;
+}
+
+#name-of-city {
+    text-decoration: underline;
+}
+
+     /*====Search bar====*/
+
+.search-bar{
+    display: flex;
+    gap: 5px;
+
+}
+
+.search-bar input{
+    width: 100%;
+    text-align: center;
+    border: 1px solid rgb(233, 228, 228);
+    font-size: 20px;
+    border-radius: 14px;
+    padding: 6px 8px
+}
+
+.search-bar button {
+    padding: 6px 8px;
+    background: #e7351a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+    /*====The bottom overview====*/
+
+.overview{
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    margin-top: 100px;
+    text-align: center;
+}
+
+
+
+            /*======== University Page ======== */
+
+.maincontent-uni h1, #P1 {
+   text-align: center;
+   padding: 10px;  /*====top, bottom, left, right=====*/
+   background: radial-gradient(circle, #5e2212 0%, #000000 80%);
+}
+    /*=====Trusted University in Cambodia=====*/
+
+.maincontent-uni h1{
+    font-size: 40px;
+    letter-spacing: -1px;
+    color: white;
+}
+
+.maincontent-uni p{
+    font-size: 15px;
+    color: rgb(173, 160, 160);
+}
+        /*==== Sorted Major ====*/
+.filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+}
+
+.filter-button {
+    padding: 5px 16px;
+    border: 1.5px solid #333;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #444;
+}
+
+.filter-button:hover {
+    background-color: #d71818;
+    color: white;
+    cursor: pointer;
+}
+
+.all-university{
+    text-align: center;
+    margin: 30px;
+}
+
+    /*====All Uni Card====*/
+
+.all-uni-card{
+    margin: 50px 0 0 0;
+    justify-content: flex-start;
+}
+
+.all-uni-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 40px;
+}
+
+.card-info {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    gap:10px;
+    overflow: hidden;
+}
+
+.logo{
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.scholarship-badge button{
+    padding: 5px;
+    border: 2px solid #E6B380;
+    border-radius: 999px;
+    background-color: #FFF9E6;
+    color: #C25116;
+        
+}
+
+.all-uni-card img{
+    width: 80px;
+    height: auto;
+}
+
+.major-offered{
+    margin: 10px;
+    gap: 10px;
+}
+
+.major-offered button{
+    gap: 10px;
+}
+
+.major-button{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 20px;
+}
+
+.major-button button{
+    background-color: rgb(238, 232, 223);
+    border-radius: 10px;
+}
+
+.name-button {
+    padding: 5px
+}
+
+.Tuition{
+    text-align: left;
+    background-color: antiquewhite;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.overview-detail button{
+    border-radius: 10px;
+    background-color: black;
+
+}
+
+.view-detail{
+    margin-top: 10px;
+    border-radius: 40px;
+    justify-items: left;
+}
+
+.Tuition button{
+    padding: 5px;
+    background-color: #000000;
+    color: white;
+    cursor: pointer;
+}
+
+
+            /*========== About Page ==========*/
+
+h1{
+    margin: 20px;
+    text-align: center;
+}
+
+.About{
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.instruction{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.step{
+    width: 50px;
+    padding:  15px;
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+
+.instruction h4{
+    font-size: 30px;
+}
+
+.instruction p{
+    text-align: center;
+    font-size: 24px;
+}
+
+
+            /*========= Contact Page =========*/
+
+    /*==== We'd love to hear from you ====*/
+.contact-hero{
+    margin-top: 40px;
+    justify-items: center;
+}
+.contact-hero-badge {
+    padding: 8px;
+    background-color: #ecd8c3;
+    border-radius: 999px;
+}
+    /*==== Get in Touch ====*/
+.container{
+    margin: 50 auto;
+    background-color: #f9dbbe;
+    padding: 0 200px;
+    text-align: center;
+   
+}
+
+    /*==== Send us Message =====*/
+.form-container{
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgb(243, 240, 240);
+    justify-items: center;
+}
+
+.form-container input{
+    width: 100%;
+    padding: 10px;
+    text-align: left;
+}
+
+#submit{
+    padding: 12px 80px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+    /*==== Location and Social media ====*/
+    
+footer{
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+}
+
+
+.footer{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding:100px;
+    background-color: black;
+    color: white;
+}
+
+.footer p{
+    color: #8d8b89;
+}
+
+.copywrited{
+    text-align: center;
+    color: #8d8b89;
+}
+
+
+.address-email{
+    justify-items: center;
+}
+
+.location {
+    display: flex;
+}
+
+.social-connection{
+    justify-items: center;
+    margin-bottom: 10px;
+}
